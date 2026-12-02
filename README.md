@@ -1,4 +1,4 @@
-﻿# Hi, I'm Sagar P
+﻿# Hi, I'm Sagar 
 ### Aspiring Software Engineer | AI & ML Enthusiast
 I am passionate about building practical software solutions
 and applying technology to solve real-world challenges.
